@@ -129,7 +129,7 @@ This repo is a collection of AWESOME things about domain adaptation, including p
 
 **Conference**
 
-* Unsupervised Pixel–Level Domain Adaptation with Generative Adversarial Networks [\[CVPR2017\]](http://openaccess.thecvf.com/content_cvpr_2017/papers/Bousmalis_Unsupervised_Pixel-Level_Domain_CVPR_2017_paper.pdf) [\[Tensorflow(Official)\]](https://github.com/tensorflow/models/tree/master/research/domain_adaptation) ⭐ 77,636 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16 [\[Pytorch\]](https://github.com/vaibhavnaagar/pixelDA_GAN) ⭐ 66 | 🐛 1 | 🌐 Python | 📅 2019-08-17
+* Unsupervised Pixel–Level Domain Adaptation with Generative Adversarial Networks [\[CVPR2017\]](http://openaccess.thecvf.com/content_cvpr_2017/papers/Bousmalis_Unsupervised_Pixel-Level_Domain_CVPR_2017_paper.pdf) [\[Tensorflow(Official)\]](https://github.com/tensorflow/models/tree/master/research/domain_adaptation) ⭐ 77,635 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16 [\[Pytorch\]](https://github.com/vaibhavnaagar/pixelDA_GAN) ⭐ 66 | 🐛 1 | 🌐 Python | 📅 2019-08-17
 * Maximum Classifier Discrepancy for Unsupervised Domain Adaptation [\[CVPR2018\]](http://openaccess.thecvf.com/content_cvpr_2018/papers/Saito_Maximum_Classifier_Discrepancy_CVPR_2018_paper.pdf) [\[Pytorch(Official)\]](https://github.com/mil-tokyo/MCD_DA) ⭐ 577 | 🐛 27 | 🌐 Python | 📅 2022-10-07
 * CyCADA: Cycle-Consistent Adversarial Domain Adaptation [\[ICML2018\]](http://proceedings.mlr.press/v80/hoffman18a.html) [\[Pytorch(official)\]](https://github.com/jhoffman/cycada_release) ⭐ 567 | 🐛 15 | 🌐 Python | 📅 2021-09-23
 * Conditional Adversarial Domain Adaptation [\[NIPS2018\]](http://papers.nips.cc/paper/7436-conditional-adversarial-domain-adaptation) [\[Pytorch(official)\]](https://github.com/thuml/CDAN) ⭐ 423 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2021-08-25  [\[Pytorch(third party)\]](https://github.com/thuml/CDAN) ⭐ 423 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2021-08-25
@@ -152,7 +152,7 @@ This repo is a collection of AWESOME things about domain adaptation, including p
 * Gradually Vanishing Bridge for Adversarial Domain Adaptation [\[CVPR2020\]](https://openaccess.thecvf.com/content_CVPR_2020/papers/Cui_Gradually_Vanishing_Bridge_for_Adversarial_Domain_Adaptation_CVPR_2020_paper.pdf) [\[Pytorch\]](https://github.com/cuishuhao/GVB) ⭐ 82 | 🐛 8 | 🌐 Python | 📅 2023-10-03
 * Transferable Adversarial Training: A General Approach to Adapting Deep Classifiers [\[ICML2019\]](http://proceedings.mlr.press/v97/liu19b/liu19b.pdf) [\[Pytorch\]](https://github.com/thuml/Transferable-Adversarial-Training) ⭐ 81 | 🐛 4 | 🌐 Python | 📅 2019-05-12
 * A Closer Look at Smoothness in Domain Adversarial Training [\[ICML2022\]](https://arxiv.org/abs/2206.08213) [\[Pytorch\]](https://github.com/val-iisc/SDAT) ⭐ 71 | 🐛 3 | 🌐 Python | 📅 2024-04-11
-* Cross-Domain Gradient Discrepancy Minimization for Unsupervised Domain Adaptation [\[CVPR2021\]](https://openaccess.thecvf.com/content/CVPR2021/papers/Du_Cross-Domain_Gradient_Discrepancy_Minimization_for_Unsupervised_Domain_Adaptation_CVPR_2021_paper.pdf) [\[Pytorch\]](https://github.com/lijin118/CGDM) ⭐ 69 | 🐛 6 | 🌐 Python | 📅 2022-10-24
+* Cross-Domain Gradient Discrepancy Minimization for Unsupervised Domain Adaptation [\[CVPR2021\]](https://openaccess.thecvf.com/content/CVPR2021/papers/Du_Cross-Domain_Gradient_Discrepancy_Minimization_for_Unsupervised_Domain_Adaptation_CVPR_2021_paper.pdf) [\[Pytorch\]](https://github.com/lijin118/CGDM) ⭐ 68 | 🐛 6 | 🌐 Python | 📅 2022-10-24
 * Unifying Unsupervised Domain Adaptation and Zero-Shot Visual Recognition [\[IJCNN2019\]](https://arxiv.org/abs/1903.10601) [\[Matlab\]](https://github.com/hellowangqian/domain-adaptation-capls) ⭐ 62 | 🐛 0 | 🌐 MATLAB | 📅 2022-01-29
 * Multi-Adversarial Domain Adaptation [\[AAAI2018\]](http://ise.thss.tsinghua.edu.cn/~mlong/doc/multi-adversarial-domain-adaptation-aaai18.pdf) [\[Caffe(Official)\]](https://github.com/thuml/MADA) ⭐ 61 | 🐛 3 | 🌐 C++ | 📅 2018-10-15
 * Collaborative and Adversarial Network for Unsupervised Domain Adaptation [\[CVPR2018\]](http://openaccess.thecvf.com/content_cvpr_2018/papers/Zhang_Collaborative_and_Adversarial_CVPR_2018_paper.pdf) [\[Pytorch\]](https://github.com/zhangweichen2006/iCAN) ⭐ 34 | 🐛 0 | 🌐 Python | 📅 2020-10-28
@@ -559,7 +559,7 @@ This repo is a collection of AWESOME things about domain adaptation, including p
 
 * Separate to Adapt: Open Set Domain Adaptation via Progressive Separation [\[CVPR2019\]](http://openaccess.thecvf.com/content_CVPR_2019/papers/Liu_Separate_to_Adapt_Open_Set_Domain_Adaptation_via_Progressive_Separation_CVPR_2019_paper.pdf) [\[Pytorch\]](https://github.com/thuml/Separate_to_Adapt) ⭐ 62 | 🐛 5 | 🌐 Python | 📅 2019-08-07
 * Open Set Domain Adaptation by Backpropagation [\[ECCV2018\]](http://openaccess.thecvf.com/content_ECCV_2018/papers/Kuniaki_Saito_Adversarial_Open_Set_ECCV_2018_paper.pdf) [\[Pytorch(Official)\]](https://github.com/ksaito-ut/OPDA_BP) ⭐ 60 | 🐛 5 | 🌐 Python | 📅 2019-04-04 [\[Tensorflow\]](https://github.com/Mid-Push/Open_set_domain_adaptation) ⭐ 31 | 🐛 4 | 🌐 Python | 📅 2019-03-03 [\[Pytorch\]](https://github.com/YU1ut/openset-DA) ⭐ 79 | 🐛 6 | 🌐 Python | 📅 2018-11-12
-* On the Effectiveness of Image Rotation for Open Set Domain Adaptation [\[ECCV2020\]](http://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123610409.pdf) [\[Pytorch\]](https://github.com/silvia1993/ROS) ⭐ 41 | 🐛 3 | 🌐 Python | 📅 2023-03-24
+* On the Effectiveness of Image Rotation for Open Set Domain Adaptation [\[ECCV2020\]](http://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123610409.pdf) [\[Pytorch\]](https://github.com/silvia1993/ROS) ⭐ 42 | 🐛 3 | 🌐 Python | 📅 2023-03-24
 * Attract or Distract: Exploit the Margin of Open Set [\[ICCV2019\]](https://openaccess.thecvf.com/content_ICCV_2019/papers/Feng_Attract_or_Distract_Exploit_the_Margin_of_Open_Set_ICCV_2019_paper.pdf) [\[code\]](https://github.com/qy-feng/margin-openset) ⭐ 35 | 🐛 4 | 🌐 Python | 📅 2020-12-19
 * Progressive Graph Learning for Open-Set Domain Adaptation [\[ICML2020\]](https://proceedings.icml.cc/static/paper_files/icml/2020/136-Paper.pdf) [\[Pytorch\]](https://github.com/BUserName/PGL) ⭐ 34 | 🐛 2 | 🌐 Python | 📅 2023-06-19
 * Distinguish Then Exploit: Source-free Open Set Domain Adaptation via Weight Barcode Estimation and Sparse Label Assignment [\[CVPR2025\]](https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Distinguish_Then_Exploit_Source-free_Open_Set_Domain_Adaptation_via_Weight_CVPR_2025_paper.pdf)
@@ -1299,8 +1299,8 @@ This repo is a collection of AWESOME things about domain adaptation, including p
 
 # Other Resources
 
-* [transferlearning](https://github.com/jindongwang/transferlearning) ⭐ 14,387 | 🐛 23 | 🌐 Python | 📅 2025-02-18
+* [transferlearning](https://github.com/jindongwang/transferlearning) ⭐ 14,385 | 🐛 23 | 🌐 Python | 📅 2025-02-18
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

@@ -134,7 +134,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77636,
+                    "stars": 77635,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:47:41.594Z"
@@ -659,7 +659,7 @@
                     "open_issues": 6,
                     "owner": "lijin118",
                     "repo": "CGDM",
-                    "stars": 69,
+                    "stars": 68,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:47:41.594Z"
@@ -2712,7 +2712,7 @@
                 "open_issues": 3,
                 "owner": "silvia1993",
                 "repo": "ROS",
-                "stars": 41,
+                "stars": 42,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:47:41.594Z"
@@ -7204,7 +7204,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:34:36.503Z",
+    "last_updated": "2026-11-29T03:31:06.395Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of AWESOME things about domain adaptation",
@@ -7216,7 +7216,7 @@
       "open_issues": 2,
       "owner": "zhaoxin94",
       "repo": "awesome-domain-adaptation",
-      "stars": 5463,
+      "stars": 5461,
       "topics": [
         "adversarial-learning",
         "awesome-list",
