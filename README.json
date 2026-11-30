@@ -134,7 +134,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77635,
+                    "stars": 77631,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:47:41.594Z"
@@ -3285,7 +3285,7 @@
                 "id": 919196039,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2025-11-14T21:28:15Z",
+                "last_commit": "2026-11-29T07:16:19Z",
                 "open_issues": 0,
                 "owner": "PrasannaPulakurthi",
                 "repo": "SPM",
@@ -3788,7 +3788,7 @@
                 "id": 919196039,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2025-11-14T21:28:15Z",
+                "last_commit": "2026-11-29T07:16:19Z",
                 "open_issues": 0,
                 "owner": "PrasannaPulakurthi",
                 "repo": "SPM",
@@ -7204,7 +7204,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:31:06.395Z",
+    "last_updated": "2026-11-30T03:58:54.209Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of AWESOME things about domain adaptation",
