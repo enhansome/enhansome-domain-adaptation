@@ -134,7 +134,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77631,
+                    "stars": 77633,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:47:41.594Z"
@@ -6559,7 +6559,7 @@
                     "open_issues": 2,
                     "owner": "darrenjkt",
                     "repo": "MS3D",
-                    "stars": 210,
+                    "stars": 211,
                     "topics": [
                       "3d-object-detection",
                       "domain-adaptation",
@@ -6987,7 +6987,7 @@
                 "open_issues": 12,
                 "owner": "hendrycks",
                 "repo": "robustness",
-                "stars": 1175,
+                "stars": 1174,
                 "topics": [
                   "computer-vision",
                   "convolutional-neural-networks",
@@ -7204,7 +7204,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:58:54.209Z",
+    "last_updated": "2026-12-01T11:32:48.967Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of AWESOME things about domain adaptation",
